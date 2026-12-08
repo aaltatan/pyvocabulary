@@ -1,12 +1,12 @@
 [project]
 name = "pyvocabulary"
-version = "0.2.0"
+version = "0.2.1"
 description = "The shared core of composable, JSON-definable building blocks: named registries, JSON Schemas from signatures and JSON-path errors."
 readme = "README.md"
 authors = [
     { name = "aaltatan", email = "a.altatan@gmail.com" }
 ]
-license = "GPL-3.0-only"
+license = "MIT"
 requires-python = ">=3.12"
 dependencies = [
     "pyargprocessors>=0.2.0",
