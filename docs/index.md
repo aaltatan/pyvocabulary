@@ -1,3 +1,7 @@
+---
+title: Registries and JSON Schemas from Python function signatures
+---
+
 # pyvocabulary
 
 **The shared core of composable, JSON-definable building blocks.**
