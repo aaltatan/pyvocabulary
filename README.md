@@ -1,5 +1,7 @@
 # pyvocabulary
 
+![pyvocabulary banner](https://raw.githubusercontent.com/aaltatan/pyvocabulary/main/.github/social-preview.png)
+
 **Documentation: <https://aaltatan.github.io/pyvocabulary/>**
 
 The shared core of composable, JSON-definable building blocks, used by
